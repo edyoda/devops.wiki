@@ -1,0 +1,2 @@
+![Continuous Model](http://focusofthought.com/wp-content/uploads/2015/12/CI-CD-CD-Process.jpg)
+![Continuous Model](https://4.bp.blogspot.com/-L0bNvBeUJ0M/VwAwnxFmZEI/AAAAAAAABcg/kitQ5yqe3BsIprPs_E714JzVjIRPVN72w/s1600/CI_CDY_CDT_04.png)

@@ -2,3 +2,4 @@
 * [Devops.com](https://devops.com/)
 * [DevOps Cafe Podcast](http://devopscafe.org/)
 * [Puppet's devops resources](https://puppet.com/resources)
+* [xebialabs blog](https://blog.xebialabs.com/)
